@@ -40,3 +40,5 @@ Entities used to control feed-in mode (7)
 | askoheat_XXX_auto_feedin| send continuously the power values to the askoheat device if turned on |
 | askoheat_XXX_load_feedin | The actual value used to control heat up water. The device will automatically calculate the best heater step based on available energy. Negative values represent feed to grid which will be used for heating | 
 | askoheat_XXX_auto_feedin_buffer | Number of watts used as "buffer" of the feed-in energy. Will be subtracted from the available feed-in to keep as buffer for other devices |
+| askoheat_XXX_legio_settings_prefer_feedin_energy | Prefer feed-in energy to use for legionelly protection (only, if askoheat_XXX_load_feedin_value_enabled is not configured) |
+| load_feedin_delay_seconds | Number of seconds the usage of feed-in energy should be delay (0-120) | 
