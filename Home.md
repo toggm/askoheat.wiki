@@ -1,7 +1,5 @@
 Welcome to the askoheat wiki!
 
-# Entity descriptions
-
 # Heat mode
 The device supports several different heat mode, list in the priority applied:
 1. Manual thermostat, not via electronic evaluation, independently regulates (and limits) the set temperature.
@@ -15,6 +13,8 @@ The device supports several different heat mode, list in the priority applied:
 9. Electronic thermostat with individual setting possibility for each control input
 10. Heating during low tariff period
 11. Supports SMA Sunny Home Manager 2.0 via SEMP: If enabled the ASKOHEAT+ will connected automatically with the Sunny Home Manager and will be listed with its three heaters.
+
+## Entity descriptions
 
 ## 5. Heater step entities
 | Entity id | Description |
